@@ -28,7 +28,7 @@ def index_ja(lang, app_id):
 <h2>映像は iPhone の外に出しません</h2>
 <p>顔の読み取りはすべて端末の中で行います。アカウント登録もいりません。</p>
 <h2>料金</h2>
-<p>無料: 1人ぶんの前髪の線（何回でも）と、左右チェック1回。<br>Pro: 左右チェックの回数無制限・2人目から・横の髪の線・記録と次に切る頃のお知らせ。年額 1,800 円（3日間の無料体験つき）か、買い切り 2,800 円。</p>
+<p>無料: はじめに登録した人（自分と子ども1人まで）の前髪の線（何回でも）と、左右チェック1回。<br>Pro: 左右チェックの回数無制限・人の追加・横の髪の線・記録と次に切る頃のお知らせ。年額 1,800 円（3日間の無料体験つき）か、買い切り 2,800 円。</p>
 </section>
 """
 
@@ -50,7 +50,7 @@ def index_en(lang, app_id):
 <h2>Everything stays on your iPhone</h2>
 <p>Faces are read on the device. Nothing is uploaded, and there is no account.</p>
 <h2>Pricing</h2>
-<p>Free: the bangs line for one person, any number of times, and one left/right check.<br>Pro: unlimited checks, more people, side lines, history and reminders. Yearly with a 3-day free trial, or a one-time purchase.</p>
+<p>Free: the bangs line for the people you add at setup (you and one child), any number of times, and one left/right check.<br>Pro: unlimited checks, more people, side lines, history and reminders. Yearly with a 3-day free trial, or a one-time purchase.</p>
 </section>
 """
 
