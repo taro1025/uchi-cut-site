@@ -8,7 +8,7 @@ import sys
 from PIL import Image
 
 ROOT = pathlib.Path(__file__).parent
-BASE = "https://taro1025.github.io/uchi-cut-site/"
+BASE = "https://uchicut.process-craft-ai.com/"
 APP_ID = None
 MAIL = "rintaro.sakino@process-craft-ai.com"
 UPDATED = "2026-12-21"
