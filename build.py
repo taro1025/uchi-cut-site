@@ -9,7 +9,7 @@ from PIL import Image
 
 ROOT = pathlib.Path(__file__).parent
 BASE = "https://uchicut.process-craft-ai.com/"
-APP_ID = None
+APP_ID = "6850670126"
 MAIL = "rintaro.sakino@process-craft-ai.com"
 UPDATED = "2026-12-21"
 
